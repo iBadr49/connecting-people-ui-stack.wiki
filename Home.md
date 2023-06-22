@@ -2,6 +2,6 @@
 
 ***
 
-[Opdracht]()
+- [Opdracht](https://github.com/iBadr49/connecting-people-ui-stack/wiki/1.-Opdracht)
 
-[Ontwerpen]()
+- [Ontwerpen](https://github.com/iBadr49/connecting-people-ui-stack/wiki/2.-Ontwerpen)
